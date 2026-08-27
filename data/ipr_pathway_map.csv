@@ -1,0 +1,8 @@
+product_category,ipr_type,priority,preliminary_check,required_user_facts,source_ids,expected_output
+classical_medicine,patent,low,Known classical subject matter may create novelty or traditional-knowledge concerns,Classical source ingredients preparation process biological resource associated TK,PATENTS-ACT-1970;TKDL-CSIR,Explain possible exclusion and recommend prior-art review
+proprietary_new_formulation,patent,high,Assess novelty inventive step industrial applicability and exclusions,New technical feature composition process evidence publication history,PATENTS-ACT-1970;PATENTS-RULES-2003;TKDL-CSIR,Patentability checklist with citations
+phytopharmaceutical_candidate,patent,high,Assess biological-resource disclosure TK and ABS issues in addition to patentability,Source and geographic origin applicant nationality access history associated TK,PATENTS-ACT-1970;PATENTS-RULES-2003;NBA-ABS;TKDL-CSIR,Patent and ABS escalation checklist
+ayurveda_aahar,trademark,high,Assess distinctiveness similarity and goods or services class,Proposed mark pronunciation owner intended goods market,TM-ACT-1999;TM-RULES-2017,Trademark search and filing pathway
+cosmetic,design,medium,Assess visible shape configuration pattern or ornament and prior publication,Images article class publication history,DESIGNS-ACT-2000;DESIGNS-RULES-2001,Design eligibility pathway
+regional_ayurveda_product,gi,medium,Assess geographical origin quality reputation and producer community linkage,Place of origin producer association specification map evidence,GI-ACT-1999;GI-RULES-2002,GI suitability warning and application pathway
+

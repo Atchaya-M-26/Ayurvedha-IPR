@@ -1,0 +1,62 @@
+[
+  {
+    "rule_id": "PAT-NOVELTY-01",
+    "ipr_type": "patent",
+    "name": "Novelty and prior art",
+    "trigger": "always",
+    "status": "needs_review",
+    "reason": "Novelty and inventive step are separate questions. The invention must be checked against published patents, literature, and documented traditional knowledge before a patentability view can be formed.",
+    "source_ids": ["PATENTS-ACT-1970", "PATENTS-RULES-2003", "TKDL-CSIR"],
+    "provisions": ["Patents Act, Section 2(1)(ja)", "Patents Act, Section 3", "Patents Rules, 2003"]
+  },
+  {
+    "rule_id": "PAT-TK-EXCLUSION-01",
+    "ipr_type": "patent",
+    "name": "Traditional knowledge exclusion",
+    "trigger": "associated_tk_yes",
+    "status": "attention",
+    "reason": "The formulation uses ingredients associated with traditional knowledge. Check relevant traditional-knowledge sources and determine whether the claimed formulation or use is already known before assessing patentability.",
+    "source_ids": ["PATENTS-ACT-1970", "TKDL-CSIR"],
+    "provisions": ["Patents Act, Section 3(p)", "Patents Act, Section 25(1)(k)", "TKDL public information"]
+  },
+  {
+    "rule_id": "ABS-REVIEW-01",
+    "ipr_type": "any",
+    "name": "Biological resource and ABS review",
+    "trigger": "biological_resource_yes",
+    "status": "needs_review",
+    "reason": "Biological resources are indicated. Determine whether applicable biodiversity or ABS requirements are triggered based on the resource, source, use, applicant or entity, and applicable Indian law.",
+    "source_ids": ["PATENTS-ACT-1970", "NBA-ABS"],
+    "provisions": ["Patents Act, Section 10(4)(d)(ii)", "Biological Diversity Act, Section 6", "Biological Diversity Act, Section 21"]
+  },
+  {
+    "rule_id": "TM-DISTINCTIVENESS-01",
+    "ipr_type": "trademark",
+    "name": "Distinctiveness and similarity",
+    "trigger": "always",
+    "status": "needs_review",
+    "reason": "The proposed mark requires a distinctiveness and conflicting-mark search in the relevant goods or services class.",
+    "source_ids": ["TM-ACT-1999", "TM-RULES-2017"],
+    "provisions": ["Trade Marks Act, Section 9", "Trade Marks Act, Section 11", "Trade Marks Rules, 2017"]
+  },
+  {
+    "rule_id": "DES-VISUAL-01",
+    "ipr_type": "design",
+    "name": "Visual design eligibility",
+    "trigger": "always",
+    "status": "needs_review",
+    "reason": "Design protection depends on new or original visual features and whether the design was publicly disclosed before filing.",
+    "source_ids": ["DESIGNS-ACT-2000", "DESIGNS-RULES-2001"],
+    "provisions": ["Designs Act, Section 2(d)", "Designs Act, Section 4", "Designs Act, Section 5"]
+  },
+  {
+    "rule_id": "GI-ORIGIN-01",
+    "ipr_type": "gi",
+    "name": "Geographical origin and reputation",
+    "trigger": "always",
+    "status": "needs_review",
+    "reason": "GI suitability requires evidence connecting the product's quality, reputation, or characteristic to a defined geographical area and producer group.",
+    "source_ids": ["GI-ACT-1999", "GI-RULES-2002"],
+    "provisions": ["GI Act, Section 2(1)(e)", "GI Act, Section 8", "GI Act, Section 9"]
+  }
+]

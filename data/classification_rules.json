@@ -1,0 +1,11 @@
+{
+  "categories": [
+    "classical_medicine",
+    "proprietary_new_formulation",
+    "phytopharmaceutical_candidate",
+    "ayurveda_aahar",
+    "cosmetic",
+    "requires_expert_classification"
+  ],
+  "note": "Initial rules are implemented in backend/main.py and should be validated by an Ayurveda/regulatory expert."
+}

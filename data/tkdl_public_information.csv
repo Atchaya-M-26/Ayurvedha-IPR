@@ -1,0 +1,9 @@
+field,value,source_url,access_note
+name,Traditional Knowledge Digital Library,https://www.csir.res.in/en/documents/tkdl,Public CSIR description
+purpose,Protect Indian traditional medicinal knowledge and help prevent wrongful patent grants,https://www.csir.res.in/en/documents/tkdl,Public summary only
+systems_covered,Ayurveda Siddha Unani Sowa Rigpa and Yoga,https://www.csir.res.in/en/documents/tkdl,Public CSIR description
+languages,English Japanese French German and Spanish,https://www.csir.res.in/en/documents/tkdl,Public CSIR description
+classification,Traditional Knowledge Resource Classification TKRC,https://www.csir.res.in/en/documents/tkdl,Public CSIR description
+prior_art_role,Bridges traditional medicine texts and patent examination prior art,https://www.csir.res.in/en/documents/tkdl,Use as a possible TK flag not as a definitive patent opinion
+access_model,Patent offices access TKDL under non-disclosure agreements,https://www.csir.res.in/en/documents/tkdl,Do not reproduce restricted records or claim direct database access
+project_use,Use public classical texts and permitted references for a preliminary TK overlap check,https://www.csir.res.in/en/documents/tkdl,Requires permission review before adding any non-public material

@@ -1,0 +1,110 @@
+[
+  {
+    "document_id": "PATENTS-ACT-1970",
+    "title": "Patents Act 1970",
+    "jurisdiction": "india",
+    "document_type": "act",
+    "source_url": "https://ipindia.gov.in/acts/patent-act-1970",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "PATENTS-RULES-2003",
+    "title": "Patents Rules 2003",
+    "jurisdiction": "india",
+    "document_type": "rules",
+    "source_url": "https://ipindia.gov.in/pages/patents/rules-patents-2003",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "NBA-ABS",
+    "title": "National Biodiversity Authority ABS resources",
+    "jurisdiction": "india",
+    "document_type": "regulatory_portal",
+    "source_url": "https://nbaindia.nic.in/",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "FSSAI-AYURVEDA-AHARA",
+    "title": "Food Safety and Standards Ayurveda Aahara Regulations 2022",
+    "jurisdiction": "india",
+    "document_type": "regulations",
+    "source_url": "https://fssai.gov.in/food-law/regulations",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "GI-ACT-1999",
+    "title": "Geographical Indications of Goods Registration and Protection Act 1999",
+    "jurisdiction": "india",
+    "document_type": "act",
+    "source_url": "https://ipindia.gov.in/",
+    "last_verified_date": "2026-08-27",
+    "status": "metadata_pending_official_gi_url"
+  },
+  {
+    "document_id": "GI-RULES-2002",
+    "title": "Geographical Indications of Goods Registration and Protection Rules 2002",
+    "jurisdiction": "india",
+    "document_type": "rules",
+    "source_url": "https://ipindia.gov.in/",
+    "last_verified_date": "2026-08-27",
+    "status": "metadata_pending_official_gi_url"
+  },
+  {
+    "document_id": "TM-ACT-1999",
+    "title": "Trade Marks Act 1999",
+    "jurisdiction": "india",
+    "document_type": "act",
+    "source_url": "https://ipindia.gov.in/tm-act-1999",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "TM-RULES-2017",
+    "title": "Trade Marks Rules 2017",
+    "jurisdiction": "india",
+    "document_type": "rules",
+    "source_url": "https://ipindia.gov.in/tm-rules-2017",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "DESIGNS-ACT-2000",
+    "title": "The Designs Act 2000",
+    "jurisdiction": "india",
+    "document_type": "act",
+    "source_url": "https://ipindia.gov.in/the-designs-act-2000",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "DESIGNS-RULES-2001",
+    "title": "The Designs Rules 2001",
+    "jurisdiction": "india",
+    "document_type": "rules",
+    "source_url": "https://ipindia.gov.in/acts/designs-rules-2001",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "CDSCO-AYUSH",
+    "title": "AYUSH and Indian System of Medicines resources",
+    "jurisdiction": "india",
+    "document_type": "regulatory_portal",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Aayush/",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "TKDL-CSIR",
+    "title": "Traditional Knowledge Digital Library Unit information",
+    "jurisdiction": "india",
+    "document_type": "official_information",
+    "source_url": "https://www.csir.res.in/en/documents/tkdl",
+    "last_verified_date": "2026-08-27",
+    "status": "public_summary_only"
+  }
+]
