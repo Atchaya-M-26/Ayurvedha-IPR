@@ -40,18 +40,18 @@
     "title": "Geographical Indications of Goods Registration and Protection Act 1999",
     "jurisdiction": "india",
     "document_type": "act",
-    "source_url": "https://ipindia.gov.in/",
+    "source_url": "https://www.ipindia.gov.in/geographical-indications-resources-act",
     "last_verified_date": "2026-08-27",
-    "status": "metadata_pending_official_gi_url"
+    "status": "source_registered"
   },
   {
     "document_id": "GI-RULES-2002",
     "title": "Geographical Indications of Goods Registration and Protection Rules 2002",
     "jurisdiction": "india",
     "document_type": "rules",
-    "source_url": "https://ipindia.gov.in/",
+    "source_url": "https://www.ipindia.gov.in/geographical-indications-resources-rules",
     "last_verified_date": "2026-08-27",
-    "status": "metadata_pending_official_gi_url"
+    "status": "source_registered"
   },
   {
     "document_id": "TM-ACT-1999",
@@ -106,5 +106,86 @@
     "source_url": "https://www.csir.res.in/en/documents/tkdl",
     "last_verified_date": "2026-08-27",
     "status": "public_summary_only"
+  },
+  {
+    "document_id": "BIODIVERSITY-ACT-2002",
+    "title": "Biological Diversity Act 2002",
+    "jurisdiction": "india",
+    "document_type": "act",
+    "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2046?view_type=browse",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "FSSAI-REGULATIONS",
+    "title": "FSSAI food and Ayurveda-Aahara regulations portal",
+    "jurisdiction": "india",
+    "document_type": "regulatory_portal",
+    "source_url": "https://fssai.gov.in/food-law/regulations",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "NBA-ABS-PORTAL",
+    "title": "National Biodiversity Authority portal",
+    "jurisdiction": "india",
+    "document_type": "regulatory_portal",
+    "source_url": "https://nbaindia.nic.in/",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "CDSCO-TRADITIONAL-DRUGS",
+    "title": "CDSCO Traditional Drugs resources",
+    "jurisdiction": "india",
+    "document_type": "regulatory_portal",
+    "source_url": "https://www.cdsco.gov.in/opencms/opencms/en/Traditional_Drugs/",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "DRUGS-COSMETICS-RULES-1945",
+    "title": "Drugs and Cosmetics Rules 1945",
+    "jurisdiction": "india",
+    "document_type": "rules",
+    "source_url": "https://www.cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "COPYRIGHT-ACT-1957",
+    "title": "Copyright Act 1957 official resources",
+    "jurisdiction": "india",
+    "document_type": "act_resource",
+    "source_url": "https://www.ipindia.gov.in/storage/uploads/pages/pdfs/5peXVNWVbdtQkwLG4Dlo0AUE6SQ8ueAEXZFRGQg6.pdf",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "DRUGS-COSMETICS-ACT-1940",
+    "title": "Drugs and Cosmetics Act 1940 official resources",
+    "jurisdiction": "india",
+    "document_type": "act_resource",
+    "source_url": "https://www.cdsco.gov.in/opencms/opencms/en/Acts-and-rules/",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "PPVFR-ACT-2001",
+    "title": "Protection of Plant Varieties and Farmers Rights Act 2001",
+    "jurisdiction": "india",
+    "document_type": "act",
+    "source_url": "https://plantauthority.gov.in/sites/default/files/ppvfract2001.pdf",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
+  },
+  {
+    "document_id": "PPVFR-RULES-2003",
+    "title": "Protection of Plant Varieties and Farmers Rights Rules 2003",
+    "jurisdiction": "india",
+    "document_type": "rules",
+    "source_url": "https://plantauthority.gov.in/sites/default/files/ppvfrarules2003.pdf",
+    "last_verified_date": "2026-08-27",
+    "status": "source_registered"
   }
 ]

@@ -15,7 +15,7 @@
     "name": "Traditional knowledge exclusion",
     "trigger": "associated_tk_yes",
     "status": "attention",
-    "reason": "The formulation uses ingredients associated with traditional knowledge. Check relevant traditional-knowledge sources and determine whether the claimed formulation or use is already known before assessing patentability.",
+    "reason": "The formulation contains ingredients associated with traditional knowledge. This flags a potential traditional-knowledge-related patentability issue; verify the claimed formulation or use against the applicable provisions and documented TK sources before reaching a patentability view.",
     "source_ids": ["PATENTS-ACT-1970", "TKDL-CSIR"],
     "provisions": ["Patents Act, Section 3(p)", "Patents Act, Section 25(1)(k)", "TKDL public information"]
   },
@@ -26,7 +26,7 @@
     "trigger": "biological_resource_yes",
     "status": "needs_review",
     "reason": "Biological resources are indicated. Determine whether applicable biodiversity or ABS requirements are triggered based on the resource, source, use, applicant or entity, and applicable Indian law.",
-    "source_ids": ["PATENTS-ACT-1970", "NBA-ABS"],
+    "source_ids": ["PATENTS-ACT-1970", "NBA-ABS-PORTAL"],
     "provisions": ["Patents Act, Section 10(4)(d)(ii)", "Biological Diversity Act, Section 6", "Biological Diversity Act, Section 21"]
   },
   {

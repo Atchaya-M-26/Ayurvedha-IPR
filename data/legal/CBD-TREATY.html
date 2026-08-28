@@ -1,0 +1,934 @@
+
+<!DOCTYPE html>
+<html id="CHtml" lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head id="Head1"><link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/combine/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" /><link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/combine/npm/animate.css@3.5.2/animate.min.css" /><link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/combine/npm/@scbd/www-css@1.0.2/dist/style.min.css" /><meta charset="utf-8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7S1TPRE7F5"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments) }; gtag("js", new Date()); gtag("set", "developer_id.dMDhkMT", true); gtag("config", "G-7S1TPRE7F5", { "groups": "default", "page_placeholder": "PLACEHOLDER_page_location", "allow_ad_personalization_signals": false });</script>
+
+<meta name="MobileOptimized" content="width" /><meta name="HandheldFriendly" content="true" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><meta http-equiv="x-ua-compatible" content="ie=edge" /><link rel="shortcut icon" href="/themes/custom/bootstrap_sass/favicon.ico" type="image/vnd.microsoft.icon" /><title>Text of the Convention</title><link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css?family=BenchNine:300,400,600,900" /><link rel="preload" href="/themes/custom/bootstrap_sass/fonts/benchnine-v9-latin-regular.woff2" as="font" type="font/woff2" />
+
+<script src="//use.fontawesome.com/releases/v6.1.0/js/all.js" defer crossorigin="anonymous"></script>
+<script src="//use.fontawesome.com/releases/v6.1.0/js/v4-shims.js" defer crossorigin="anonymous"></script>
+    
+    <!--[if IE 9]>
+    <script src="https://cdn.jsdelivr.net/gh/coliff/bootstrap-ie8/js/bootstrap-ie9.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/gh/coliff/bootstrap-ie8/css/bootstrap-ie9.min.css" rel="stylesheet" /><link href="/themes/custom/bootstrap_sass/css/ie-9-fix.css" rel="stylesheet" />
+    <![endif]-->
+
+    <!--[if lt IE 9]>
+    <style type="text/css">
+      #page-wrapper {
+        display: none;
+      }
+    </style>
+    <![endif]-->
+      
+  <meta name="dc.title" content="Text of the Convention" />
+<meta name="dc.publisher" content="Secretariat of the Convention on Biological Diversity" />
+<meta name="dc.creator" content="Biosafety Unit" />
+<meta name="dc.date" content="2016-05-13T13:53:02Z" />
+<meta name="dc.language" content="en" />
+<meta name="dc.rights" content="Copyright 2001-2011, Secretariat of the Convention on Biological Diversity" />
+
+<!-- SCRIPT FILES -->
+<script src="//code.jquery.com/jquery-2.1.4.min.js" type="text/javascript"></script>
+<script src="//code.jquery.com/jquery-migrate-1.2.1.min.js" type="text/javascript"></script>
+<script src="/cms/scripts/base-4.1.9550.31259.js" type="text/javascript"></script>
+
+<!-- STYLESHEETS -->
+<link href="/cms/styles/base-4.1.9550.31259.css" rel="stylesheet" type="text/css" />
+<link href="https://prod.drupal.www.infra.cbd.int/modules/custom/cbd_carousel/css/carousel.css?pyapem" rel="stylesheet" type="text/css" />
+<link href="/styles/ui/templates/phoenix/cms-overrides.css" rel="stylesheet" type="text/css" />
+</head>
+ 
+   <body id="CBody" class="layout-no-sidebars page-node-769 path-node node--type-article phoenix bootstrap4">
+
+<script>
+    (function(window, document) { "use strict";
+
+    var ACCOUNTS_URL         = 'https://accounts.cbd.int';
+    var authenticationFrame  = null;
+    var onAuthorizeCallbacks = [];
+
+	//==============================
+	//
+	//
+	//==============================
+	function authenticate(token) {
+
+        $.ajax({
+            url: '/cms/modules/sso/refresh-token.aspx',
+            headers: {
+                'Authorization':'Bearer '+(token||''),
+                'Content-Type':'application/json'
+            },
+            method: 'POST',
+            dataType: 'json',
+            data: {},
+            success: function(result){
+                if(result.refresh) {
+
+                    if(token && !result.isAuthenticated)
+                        clearToken();
+                    else
+                        window.location.reload();
+                }
+                else {
+                    onAuthorizeCallbacks.forEach(function(callback){
+                        callback(result);
+                    });
+                }
+            }
+        });
+	}
+
+	//==============================
+	//
+	//
+	//==============================
+	function loadToken(){
+        var msg = {
+            type: "getAuthenticationToken",
+        };
+
+        authenticationFrame.contentWindow.postMessage(JSON.stringify(msg), ACCOUNTS_URL);
+	}
+
+	//==============================
+	//
+	//
+	//==============================
+	function clearToken(){
+        var msg = {
+            type: "setAuthenticationToken",
+            authenticationToken: null,
+            expiration         : null
+        };
+
+        authenticationFrame.contentWindow.postMessage(JSON.stringify(msg), ACCOUNTS_URL);
+	}
+
+	//==============================
+	//
+	//
+	//==============================
+	function onAuthorize(callback){
+		onAuthorizeCallbacks.push(callback);
+	}
+        
+	//==============================
+	//
+	//
+	//==============================
+	window.addEventListener('message', function(event) {
+
+		if(event.origin!=ACCOUNTS_URL)
+			return;
+
+		var message = JSON.parse(event.data);
+
+		if(message.type=='authenticationToken') {
+
+            var token = message.authenticationToken;
+
+            if(message.sessionexpired) {
+                token = null;
+                clearToken();
+            }
+
+            authenticate(token || '');
+        }
+
+		if(message.type=='authenticationTokenUpdated') {
+            window.location.reload();
+        }
+	});
+        
+	//==============================
+	//
+	//
+	//==============================
+	function initialize(frame){
+        authenticationFrame = frame;
+        loadToken();
+	}
+
+    //==============================
+	//
+	// EXPORTS
+	//
+	//==============================
+	window._account = {
+		initialize : initialize,
+        onAuthorize: onAuthorize
+	}
+
+
+})(window, document);
+</script>
+
+<iframe src="https://accounts.cbd.int/app/authorize.html" style="display:none" onload="_account.initialize(event.target || event.srcElement)"></iframe>
+
+      <script>
+          if (screen.width < 375) {
+              var viewportMetaTag = document.querySelector('meta[name="viewport"]');
+              viewportMetaTag.setAttribute('content', 'user-scalable=no,width=375');
+          }
+      </script>
+      <!--[if lt IE 9]>
+      The site doesn’t support this version of the browser.<br>
+      Please download the latest version of Internet Explorer
+      <a href="https://www.microsoft.com/en-us/download/internet-explorer-9-details.aspx" style="font-family: inherit; font-weight:400;">
+      here
+      </a>
+      <![endif]-->
+      <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+      </a>
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+         <div id="page-wrapper">
+            <div id="page">
+               
+               <header id="header" class="header" role="banner" aria-label="Site header">
+                  <nav class="navbar navbar-expand-lg navbar-light bg-white">
+                     <a class="navbar-brand" href="/" title="Convention on Biological Diversity">
+                     <img src="https://www.cbd.int/themes/custom/bootstrap_sass/images/CBD_logo_green.png" alt="Convention on Biological Diversity">
+                     </a>
+                     <button class="navbar-toggler hamburger-icon collapsed" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                     <span class="line line-1"></span>
+                     <span class="line line-2"></span>
+                     <span class="line line-3"></span>
+                     </button>
+                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <div class="navbar-wrapper">
+                           <div class="nav-top">
+                              <ul class="navbar-nav mr-auto">
+                                 <li class="topmenu nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Information">
+                                    Information
+                                    </a>
+                                    <div class="Information dropdown-menu">
+                                       <div class="dropdown-item-container">
+                                          <a href="/contact" title="Contact us" class="dropdown-item">                    <span class="dropdown-item-label">Contact us</span>
+                                          </a>
+                                          <a href="/terms" title="Terms of Use" class="dropdown-item">                    <span class="dropdown-item-label">Terms of Use</span>
+                                          </a>
+                                          <a href="/privacy" title="Privacy Policy" class="dropdown-item">                    <span class="dropdown-item-label">Privacy Policy</span>
+                                          </a>
+                                          <a href="/credits" title="Credits" class="dropdown-item">                    <span class="dropdown-item-label">Credits</span>
+                                          </a>
+                                          <a href="/copyright" title="© CBD Secretariat" class="dropdown-item">                    <span class="dropdown-item-label">© CBD Secretariat</span>
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </li>
+                                 <li class="topmenu nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="About the Secretariat">
+                                    About the Secretariat
+                                    </a>
+                                    <div class="About the Secretariat dropdown-menu">
+                                       <div class="dropdown-item-container">
+                                          <a href="/staff" title="Staff" class="dropdown-item">                    <span class="dropdown-item-label">Staff</span>
+                                          </a>
+                                          <a href="/secretariat/executive-secretary/" title="Executive Secretary" class="dropdown-item">                    <span class="dropdown-item-label">Executive Secretary</span>
+                                          </a>
+                                          <a href="/museum" title="Museum of Nature and Culture" class="dropdown-item">                    <span class="dropdown-item-label">Museum of Nature and Culture</span>
+                                          </a>
+                                          <a href="/secretariat/initiatives.shtml" title="Initiatives" class="dropdown-item">                    <span class="dropdown-item-label">Initiatives</span>
+                                          </a>
+                                          <a href="/secretariat/documents.shtml" title="Secretariat Documents" class="dropdown-item">                    <span class="dropdown-item-label">Secretariat Documents</span>
+                                          </a>
+                                          <a href="/employment" title="Employment Opportunities" class="dropdown-item">                    <span class="dropdown-item-label">Employment Opportunities</span>
+                                          </a>
+                                          <a href="/secretariat/business" title="Doing Business with the CBD" class="dropdown-item">                    <span class="dropdown-item-label">Doing Business with the CBD</span>
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </li>
+                              </ul>
+
+                              
+
+<table id="signInBarXXX" cellspacing="0" cellpadding="0">
+<tr>
+    
+        <td><a id="ctl23_BSignUp" href="javascript:__doPostBack(&#39;ctl23$BSignUp&#39;,&#39;&#39;)">Sign up for an account</a></td>
+        <td><span>&#0160;|&#0160;</span></td>
+        <td><a id="ctl23_BSignIn" href="javascript:__doPostBack(&#39;ctl23$BSignIn&#39;,&#39;&#39;)">Sign In</a></td>
+    
+
+    
+</tr>
+</table>
+
+
+
+
+<script>
+    window._account.onAuthorize(function () {
+    });
+</script>
+
+                              
+
+    <div class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="langDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <span id="ctl22_CCurrentLanguage">English</span> <span class="flag-icon"></span>
+        </a>
+        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="langDropdown">
+            <div class="dropdown-item-container">
+
+                <a href="javascript:__doPostBack('ctl22$BLocale', 'ar');" id="ctl22_CLink" class="dropdown-item" hreflang="ar">              
+                        <span class="flag-icon"></span>
+                        <div id="ctl22_CLanguage" class="language-option">العربية</div>
+                    </a><a href="javascript:__doPostBack('ctl22$BLocale', 'es');" id="ctl22_CLink" class="dropdown-item" hreflang="es">              
+                        <span class="flag-icon"></span>
+                        <div id="ctl22_CLanguage" class="language-option">Espa&#241;ol</div>
+                    </a><a href="javascript:__doPostBack('ctl22$BLocale', 'fr');" id="ctl22_CLink" class="dropdown-item" hreflang="fr">              
+                        <span class="flag-icon"></span>
+                        <div id="ctl22_CLanguage" class="language-option">Fran&#231;ais</div>
+                    </a><a href="javascript:__doPostBack('ctl22$BLocale', 'ru');" id="ctl22_CLink" class="dropdown-item" hreflang="ru">              
+                        <span class="flag-icon"></span>
+                        <div id="ctl22_CLanguage" class="language-option">Русский</div>
+                    </a><a href="javascript:__doPostBack('ctl22$BLocale', 'zh');" id="ctl22_CLink" class="dropdown-item" hreflang="zh">              
+                        <span class="flag-icon"></span>
+                        <div id="ctl22_CLanguage" class="language-option">中文</div>
+                    </a>
+            </div>
+        </div>
+    </div>
+
+
+
+                              <div id="block-topsearchblock" class="settings-tray-editable block block-cbd-utility block-top-search-block" data-drupal-settingstray="editable">
+                                 <form class="views-exposed-form" data-drupal-selector="views-exposed-form-search-search" action="/search" method="get" id="views-exposed-form-search-search" accept-charset="UTF-8">
+                                    <div class="form-row">
+                                       <div data-drupal-selector="edit-actions" class="form-actions" id="edit-actions"><input data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search" value="Submit" class="button js-form-submit form-submit btn btn-primary form-control"></div>
+                                       <fieldset class="js-form-item js-form-type-textfield form-type-textfield js-form-item-query form-item-query form-group">
+                                          <label for="edit-query">Search</label>
+                                          <input data-drupal-selector="edit-query" placeholder="Search" type="text" id="edit-query" name="q" value="" size="30" maxlength="128" class="form-text form-control">
+                                       </fieldset>
+                                    </div>
+                                 </form>
+                              </div>
+
+
+                           </div>
+                           <div class="nav-main">
+                              <ul class="navbar-nav main-nav">
+                                 <li class="nav-item  main-menu-item">
+                                    <a class="nav-link " href="/convention/" role="button" title="Biodiversity Convention">
+                                    BIODIVERSITY CONVENTION
+                                    </a>
+                                 </li>
+                                 <li class="nav-item  main-menu-item">
+                                    <a class="nav-link " href="http://bch.cbd.int/protocol" role="button" title="Cartagena Protocol">
+                                    CARTAGENA PROTOCOL
+                                    </a>
+                                 </li>
+                                 <li class="nav-item  main-menu-item">
+                                    <a class="nav-link " href="/abs" role="button" title="Nagoya Protocol">
+                                    NAGOYA PROTOCOL
+                                    </a>
+                                 </li>
+                                 <li class="nav-item  main-menu-item">
+                                    <a class="nav-link " href="/countries" role="button" title="Countries">
+                                    COUNTRIES
+                                    </a>
+                                 </li>
+                                 <li class="nav-item  main-menu-item">
+                                    <a class="nav-link " href="/programmes/" role="button" title="Programmes">
+                                    PROGRAMMES
+                                    </a>
+                                 </li>
+                              </ul>
+                           </div>
+                        </div>
+                     </div>
+                  </nav>
+               </header>
+               <a id="main-content" tabindex="-1"></a>    
+               <div class="page-content">
+                  <div data-drupal-messages-fallback="" class="hidden"></div>
+                     <form method="post" action="./text/" id="Form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTM2MTcxNzAwMA9kFgICAQ8WBB4EbGFuZwUCZW4eA2RpcgUDbHRyFgICAw9kFgYCBA9kFgJmD2QWBAIBD2QWBAIBDxYEHgRocmVmBSwvdXNlci9zaWdudXAvP3JldHVybnVybD0lMmZjb252ZW50aW9uJTJmdGV4dB4JaW5uZXJodG1sBRZTaWduIHVwIGZvciBhbiBhY2NvdW50ZAIDDxYEHwIFLC91c2VyL3NpZ25pbi8/cmV0dXJudXJsPSUyZmNvbnZlbnRpb24lMmZ0ZXh0HwMFB1NpZ24gSW5kAgMPFgIeB1Zpc2libGVoFgQCAQ8WBB8CBS0vdXNlci9wcm9maWxlLz9yZXR1cm51cmw9JTJmY29udmVudGlvbiUyZnRleHQeBXRpdGxlBQpNeSBQcm9maWxlFgICAQ8WAh8DBQlBbm9ueW1vdXNkAgMPFgQfAgUOL3VzZXIvc2lnbm91dC8fAwUIU2lnbiBPdXRkAgYPZBYCZg9kFgQCAQ8WAh8DBQdFbmdsaXNoZAIIDxYCHwRoFgJmDxYCHghocmVmbGFuZwUCemhkAggPZBYIAgEPZBYEZg9kFgJmD2QWAgIBDxYCHgVzdHlsZQVEYmFja2dyb3VuZC1pbWFnZTp1cmwoLy93d3cuY2JkLmludC9pbWFnZXMvYmFubmVycy9iYW5uZXItMC0zNjc1LmpwZykWAgIBDxYCHwMFJlRoZSBDb252ZW50aW9uIG9uIEJpb2xvZ2ljYWwgRGl2ZXJzaXR5ZAIBD2QWBAIBDxYEHwIFGS9jb252ZW50aW9uL2RlZmF1bHQuc2h0bWwfAwUKQ29udmVudGlvbmQCAw9kFgJmD2QWAmYPFgIeBWNsYXNzBRpuYXZiYXItbmF2IG1yLWF1dG8gbGV2ZWwtMBYCAgkPFgYfCAUIbmF2LWl0ZW0eB3BhZ2UtaWQFBDM2OTkfBGgWAmYPFgIfAmRkAgMPZBYCAgEPZBYCZg9kFgJmD2QWAgIBDxYEHwgFFWxpc3QtdW5zdHlsZWQgbGV2ZWwtMB8EaBYCAgEPFgYfCAUHbGV2ZWwtMB8JBQQzNjk5HwRoFgICAQ8WAh8CZGQCBQ8WAh8IBS9jb2wtMTIgcGwtbWQtNCBwci1tZC00IHBsLWxnLTUgcHItbGctNSBuby1hc2lkZRYCAgUPFgIfAwUTRnJpZGF5IC8vIDUuMTMuMjAxNmQCBw8WAh8EaGRkgATEr8ZR2rZBpXjvHFwJR547V6g1jfpkUHZIzN5Wiu0=" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['Form1'];
+if (!theForm) {
+    theForm = document.Form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="F81599AD" /></div>
+                        <article role="article" about="/article/asp_net_template" typeof="schema:Article" class="node node--type-article node--view-mode-full clearfix">
+                           <header>
+                              <span property="schema:name" content="ASP.Net Template Page" class="rdf-meta hidden"></span>
+                              
+
+<style>
+
+.portal-banner {
+    display: block;
+    min-height: 100px;
+    padding:2rem;
+    text-align:center;
+    background-size:cover;
+}
+
+.portal-banner > h1{
+    color: #fff;
+    font-weight: 400;
+    font-size: 3rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    text-shadow: 2px 3px 4px rgb(32 32 32 / 50%);
+}
+
+@media (max-width: 992px)  {
+
+    .portal-banner {
+		min-height:initial;
+        padding:1rem;
+        min-height: 75px;
+
+	}
+
+    .portal-banner > h1 {
+        font-size: 2rem;
+    }
+
+}
+
+@media (min-width: 993px)  {
+}
+
+</style>
+
+<section id="ctl16_ctl00_CPortalBanner" class="portal-banner" style="background-image:url(//www.cbd.int/images/banners/banner-0-3675.jpg)">
+    <h1 id="ctl16_ctl00_CCarouselTitle">The Convention on Biological Diversity</h1>
+</section>
+
+
+
+<style>
+    .mobile-menu.navbar
+    {
+        border-bottom:solid 1px #c0c0c0;
+        font-size: 22px;
+        font-weight: 400;
+    }
+
+    .mobile-menu.navbar > .navbar-brand
+    {
+        font-size: 24px;
+    }
+    
+
+    .mobile-menu.navbar .navbar-nav .nav-item
+    {
+        border-top:solid 1px #c0c0c0;
+    }
+
+    .mobile-menu.navbar .navbar-nav .nav-item.active
+    {
+        border-left:5px solid #009b48;
+    }
+
+    .mobile-menu.navbar .navbar-nav.level-1 > .nav-item > .nav-link { padding-left: 2.0rem; }
+    .mobile-menu.navbar .navbar-nav.level-2 > .nav-item > .nav-link { padding-left: 3.0rem; }
+    .mobile-menu.navbar .navbar-nav.level-3 > .nav-item > .nav-link { padding-left: 4.0rem; }
+    .mobile-menu.navbar .navbar-nav.level-4 > .nav-item > .nav-link { padding-left: 5.0rem; }
+    .mobile-menu.navbar .navbar-nav.level-5 > .nav-item > .nav-link { padding-left: 6.0rem; }
+    .mobile-menu.navbar .navbar-nav.level-6 > .nav-item > .nav-link { padding-left: 7.0rem; }
+    
+
+
+
+</style>
+
+<nav class="mobile-menu d-lg-none navbar navbar-light light-blue lighten-4">
+
+  <!-- Navbar brand -->
+  <a href="/convention/default.shtml" id="ctl17_CPortal" class="navbar-brand">Convention</a>
+
+  <!-- Collapse button -->
+
+    <button class="navbar-toggler hamburger-icon collapsed" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+    </button>
+
+  <!-- Collapsible content -->
+  <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+      <ul id="ctl17_ctl00_CMenu" class="navbar-nav mr-auto level-0">
+    <li id="ctl17_ctl00_CMenuRow" class="nav-item" page-id="10623">
+        <a href="/gbf" id="ctl17_ctl00_CMenuRowLink" class="nav-link">GBF</a>
+    </li><li id="ctl17_ctl00_CMenuRow" class="nav-item " page-id="3697"><a id="ctl17_ctl00_CMenuRowLink" class="nav-link">About the Convention</a><ul id="ctl17_ctl00_ctl00_CMenu" class="navbar-nav mr-auto level-1">
+    <li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="7824">
+        <a href="/intro/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">Introduction</a>
+    </li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item  active" page-id="3569"><a href="/convention/text/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">Text of the Convention</a></li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="5413"><a href="/history/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">History</a></li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="3574"><a href="/convention/guide/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">Sustaining Life on Earth</a></li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="7825"><a href="/sp" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">Strategic Plan</a></li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="7838"><a href="/2011-2020/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">UN Decade for Biodiversity</a></li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="5052"><a href="/ibd/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">International Day for Biological Diversity</a></li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="3709"><a href="/decisions/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">Decisions</a></li><li id="ctl17_ctl00_ctl00_CMenuRow" class="nav-item" page-id="3749"><a href="/programmes/" id="ctl17_ctl00_ctl00_CMenuRowLink" class="nav-link">Programmes &amp; Issues</a></li>
+</ul>
+</li><li id="ctl17_ctl00_CMenuRow" class="nav-item" page-id="3702"><a id="ctl17_ctl00_CMenuRowLink" class="nav-link">Parties</a><ul id="ctl17_ctl00_ctl01_CMenu" class="navbar-nav mr-auto level-1">
+    <li id="ctl17_ctl00_ctl01_CMenuRow" class="nav-item" page-id="7408">
+        <a href="/convention/parties/list/" id="ctl17_ctl00_ctl01_CMenuRowLink" class="nav-link">List of Parties</a>
+    </li><li id="ctl17_ctl00_ctl01_CMenuRow" class="nav-item" page-id="3750"><a href="/information/nfp.shtml" id="ctl17_ctl00_ctl01_CMenuRowLink" class="nav-link">National Focal Points</a></li><li id="ctl17_ctl00_ctl01_CMenuRow" class="nav-item" page-id="5082"><a href="/contributions/" id="ctl17_ctl00_ctl01_CMenuRowLink" class="nav-link">Status of Contributions</a></li><li id="ctl17_ctl00_ctl01_CMenuRow" class="nav-item" page-id="3754"><a href="/countries" id="ctl17_ctl00_ctl01_CMenuRowLink" class="nav-link">Country Profiles</a></li>
+</ul>
+</li><li id="ctl17_ctl00_CMenuRow" class="nav-item" page-id="3359"><a id="ctl17_ctl00_CMenuRowLink" class="nav-link">Convention Bodies</a><ul id="ctl17_ctl00_ctl02_CMenu" class="navbar-nav mr-auto level-1">
+    <li id="ctl17_ctl00_ctl02_CMenuRow" class="nav-item" page-id="7827">
+        <a href="/convention/bodies/intro.shtml" id="ctl17_ctl00_ctl02_CMenuRowLink" class="nav-link">Introduction</a>
+    </li><li id="ctl17_ctl00_ctl02_CMenuRow" class="nav-item" page-id="3587"><a href="/cop/" id="ctl17_ctl00_ctl02_CMenuRowLink" class="nav-link">Conference of the Parties (COP)</a></li><li id="ctl17_ctl00_ctl02_CMenuRow" class="nav-item" page-id="3626"><a href="/sbstta/" id="ctl17_ctl00_ctl02_CMenuRowLink" class="nav-link">Scientific Body (SBSTTA)</a></li><li id="ctl17_ctl00_ctl02_CMenuRow" class="nav-item" page-id="9031"><a href="/sbi" id="ctl17_ctl00_ctl02_CMenuRowLink" class="nav-link">Subsidiary Body on Implementation (SBI)</a></li><li id="ctl17_ctl00_ctl02_CMenuRow" class="nav-item" page-id="10891"><a href="/sb8j" id="ctl17_ctl00_ctl02_CMenuRowLink" class="nav-link">Subsidiary Body on Article 8j (SB8j)</a></li><li id="ctl17_ctl00_ctl02_CMenuRow" class="nav-item" page-id="3760"><a href="/convention/wg8j.shtml" id="ctl17_ctl00_ctl02_CMenuRowLink" class="nav-link">Working Group on Article 8(j)</a></li><li id="ctl17_ctl00_ctl02_CMenuRow" class="nav-item" page-id="3761"><a href="/convention/wgpa.shtml" id="ctl17_ctl00_ctl02_CMenuRowLink" class="nav-link">Working Group on Protected Areas</a></li>
+</ul>
+</li><li id="ctl17_ctl00_CMenuRow" class="nav-item" page-id="7829"><a href="/convention/protocols" id="ctl17_ctl00_CMenuRowLink" class="nav-link">Convention Protocols</a><ul id="ctl17_ctl00_ctl03_CMenu" class="navbar-nav mr-auto level-1">
+    <li id="ctl17_ctl00_ctl03_CMenuRow" class="nav-item" page-id="7830">
+        <a href="http://bch.cbd.int/protocol/" id="ctl17_ctl00_ctl03_CMenuRowLink" class="nav-link">Cartagena Protocol</a>
+    </li><li id="ctl17_ctl00_ctl03_CMenuRow" class="nav-item" page-id="7831"><a href="/abs" id="ctl17_ctl00_ctl03_CMenuRowLink" class="nav-link">Nagoya Protocol</a></li>
+</ul>
+</li><li id="ctl17_ctl00_CMenuRow" class="nav-item" page-id="3685"><a href="/mechanisms/" id="ctl17_ctl00_CMenuRowLink" class="nav-link">Mechanisms for Implementation</a></li><li id="ctl17_ctl00_CMenuRow" class="nav-item" page-id="7046"><a href="/sp/" id="ctl17_ctl00_CMenuRowLink" class="nav-link">Strategic Plan for Biodiversity 2011-2020</a></li><li id="ctl17_ctl00_CMenuRow" class="nav-item" page-id="3699"><a id="ctl17_ctl00_CMenuRowLink" class="nav-link">Further Resources</a><ul id="ctl17_ctl00_ctl04_CMenu" class="navbar-nav mr-auto level-1">
+    <li id="ctl17_ctl00_ctl04_CMenuRow" class="nav-item" page-id="2994">
+        <a href="/gbo/" id="ctl17_ctl00_ctl04_CMenuRowLink" class="nav-link">Global Biodiversity Outlook</a>
+    </li><li id="ctl17_ctl00_ctl04_CMenuRow" class="nav-item" page-id="3756"><a href="/convention/refrhandbook.shtml" id="ctl17_ctl00_ctl04_CMenuRowLink" class="nav-link">CBD Handbook</a></li><li id="ctl17_ctl00_ctl04_CMenuRow" class="nav-item" page-id="4709"><a href="/information/" id="ctl17_ctl00_ctl04_CMenuRowLink" class="nav-link">Information Center</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <!-- Collapsible content -->
+
+</nav>
+<!--/.Navbar-->
+
+                           </header>
+                           <div class="node__content clearfix container-fluid">
+                              <section class="article-wrapper row">
+                                    <aside id="CMenuColumn" class="layout__region layout__region--left left-article-menu-container col-0 col-lg-3">
+                                        <div data-layout-content-preview-placeholder-label="&quot;Navigation block&quot; block" class="block block-cbd-article block-navigation-block">
+                                            <div class="content"><nav id="ctl27_TNav" class="sidebar-menu navbar-collapse" role="navigation">
+    
+<ul id="ctl27_TMenu" class="list-unstyled level-0">
+        
+    <li id="ctl27_TMenuItem" class="level-0" page-id="3675">
+            <a href="/convention" id="ctl27_TMenuItemLink">Convention</a>
+        </li><li id="ctl27_TMenuItem" class="level-0" page-id="10623">
+            <a href="/gbf" id="ctl27_TMenuItemLink">GBF</a>
+        </li><li id="ctl27_TMenuItem" class="level-0 active" page-id="3697">
+            <a id="ctl27_TMenuItemLink">About the Convention</a>
+        <ul id="ctl27_TMenu" class="list-unstyled level-1 active">
+        
+    <li id="ctl27_TMenuItem" class="level-1" page-id="7824">
+            <a href="/intro" id="ctl27_TMenuItemLink">Introduction</a>
+        </li><li id="ctl27_TMenuItem" class="level-1 selected" page-id="3569">
+            <a href="/convention/text" id="ctl27_TMenuItemLink">Text of the Convention</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="5413">
+            <a href="/history" id="ctl27_TMenuItemLink">History</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3574">
+            <a href="/convention/guide" id="ctl27_TMenuItemLink">Sustaining Life on Earth</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="7825">
+            <a href="/sp" id="ctl27_TMenuItemLink">Strategic Plan</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="7838">
+            <a href="/2011-2020/" id="ctl27_TMenuItemLink">UN Decade for Biodiversity</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="5052">
+            <a href="/ibd/" id="ctl27_TMenuItemLink">International Day for Biological Diversity</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3709">
+            <a href="/decisions" id="ctl27_TMenuItemLink">Decisions</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3749">
+            <a href="/programmes/" id="ctl27_TMenuItemLink">Programmes &amp; Issues</a>
+        </li></ul></li><li id="ctl27_TMenuItem" class="level-0" page-id="3702">
+            <a id="ctl27_TMenuItemLink">Parties</a>
+        <ul id="ctl27_TMenu" class="list-unstyled level-1">
+        
+    <li id="ctl27_TMenuItem" class="level-1" page-id="7408">
+            <a href="/convention/parties/list" id="ctl27_TMenuItemLink">List of Parties</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3750">
+            <a href="/information/nfp.shtml" id="ctl27_TMenuItemLink">National Focal Points</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="5082">
+            <a href="/contributions/" id="ctl27_TMenuItemLink">Status of Contributions</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3754">
+            <a href="/countries" id="ctl27_TMenuItemLink">Country Profiles</a>
+        </li></ul></li><li id="ctl27_TMenuItem" class="level-0" page-id="3359">
+            <a id="ctl27_TMenuItemLink">Convention Bodies</a>
+        <ul id="ctl27_TMenu" class="list-unstyled level-1">
+        
+    <li id="ctl27_TMenuItem" class="level-1" page-id="7827">
+            <a href="/convention/bodies/intro.shtml" id="ctl27_TMenuItemLink">Introduction</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3587">
+            <a href="/cop" id="ctl27_TMenuItemLink">Conference of the Parties (COP)</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3626">
+            <a href="/sbstta" id="ctl27_TMenuItemLink">Scientific Body (SBSTTA)</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="9031">
+            <a href="/sbi" id="ctl27_TMenuItemLink">Subsidiary Body on Implementation (SBI)</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="10891">
+            <a href="/sb8j" id="ctl27_TMenuItemLink">Subsidiary Body on Article 8j (SB8j)</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3760">
+            <a href="/convention/wg8j.shtml" id="ctl27_TMenuItemLink">Working Group on Article 8(j)</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3761">
+            <a href="/convention/wgpa.shtml" id="ctl27_TMenuItemLink">Working Group on Protected Areas</a>
+        </li></ul></li><li id="ctl27_TMenuItem" class="level-0" page-id="7829">
+            <a href="/convention/protocols" id="ctl27_TMenuItemLink">Convention Protocols</a>
+        <ul id="ctl27_TMenu" class="list-unstyled level-1">
+        
+    <li id="ctl27_TMenuItem" class="level-1" page-id="7830">
+            <a href="http://bch.cbd.int/protocol/" id="ctl27_TMenuItemLink">Cartagena Protocol</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="7831">
+            <a href="/abs" id="ctl27_TMenuItemLink">Nagoya Protocol</a>
+        </li></ul></li><li id="ctl27_TMenuItem" class="level-0" page-id="3685">
+            <a href="/mechanisms" id="ctl27_TMenuItemLink">Mechanisms for Implementation</a>
+        </li><li id="ctl27_TMenuItem" class="level-0" page-id="7046">
+            <a href="/sp" id="ctl27_TMenuItemLink">Strategic Plan for Biodiversity 2011-2020</a>
+        </li><li id="ctl27_TMenuItem" class="level-0" page-id="3699">
+            <a id="ctl27_TMenuItemLink">Further Resources</a>
+        <ul id="ctl27_TMenu" class="list-unstyled level-1">
+        
+    <li id="ctl27_TMenuItem" class="level-1" page-id="2994">
+            <a href="/gbo" id="ctl27_TMenuItemLink">Global Biodiversity Outlook</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="3756">
+            <a href="/convention/refrhandbook.shtml" id="ctl27_TMenuItemLink">CBD Handbook</a>
+        </li><li id="ctl27_TMenuItem" class="level-1" page-id="4709">
+            <a href="/information" id="ctl27_TMenuItemLink">Information Center</a>
+        </li></ul></li></ul></nav>
+
+
+<style>
+   .sidebar-menu {
+      color: white;
+      margin-left: 30px;
+    }
+
+	.sidebar-menu > ul.level-0:first-child > li:first-child > a
+    {
+        font-size:120%;
+    }
+	.sidebar-menu ul.active
+    {
+        overflow: hidden;
+        padding-left: 10px;
+    }
+    .sidebar-menu > ul > li
+    {
+        padding-left: 10px;
+    }
+    .sidebar-menu .level-0 > a {
+      color: white;
+      text-transform: uppercase;
+    }
+    .sidebar-menu .level-1 > a
+    {
+      color: white;
+    }
+    .sidebar-menu .level-2 > a
+    {
+      color: white;
+      margin-left: 20px;
+    }
+    .sidebar-menu li.active.level-0
+    {
+	  background: #137B4B;
+	  padding: 10px 30px;
+	  margin-right: 20px;
+      margin-left: -20px
+    }
+    .sidebar-menu li.active > ul.active
+    {
+	  background: #009B48;
+      margin-right: -50px;
+      margin-left: -15px;
+      padding-left: 15px;
+    }
+    .sidebar-menu li.selected > a 
+    {
+        color: #265a4f;
+        display: block;
+        background-color: white;
+    }
+    .sidebar-menu li.selected.level-0 > a 
+    {
+        margin-right: -50px;
+        margin-left: -15px;
+        padding-left: 15px;
+
+    }
+    .sidebar-menu li:not(.level-0) a::before
+    {
+        content: "\00a0 >\00a0";
+    }
+    .sidebar-menu ul.active
+    {
+        background: #009B48;
+        margin-left: -15px;
+        padding-left: 15px;
+    }
+    .sidebar-menu ul > p
+    {
+        padding-left: 10px;
+        margin-bottom: 0.2rem;
+        /*background: #009B48;*/
+    }
+    .sidebar-menu ul > p > a{
+      color: white;
+      font-size: 1.5em;
+    }
+
+    nav[id$=sidebar] ul li.no-levels {
+        background: #009B48;
+    }
+
+    nav.sidebar-menu > ul > li.selected {
+      background: white;
+    }
+</style>
+</div>
+                                        </div>
+                                    </aside>
+                                 <div class="article-section col-12 col-lg-9">
+                                    <div class="article-container container-fluid">
+                                        <div class="row">
+                                           <article id="CArticle" class="col-12 pl-md-4 pr-md-4 pl-lg-5 pr-lg-5 no-aside" class-x="col-lg-7 col-xl-8">
+                                               
+                                    <div class="article-info pt-4 mb-2">
+                                       <div class="block block-cbd-article block-social-block">
+                                          <div class="content">
+                                             <div class="article-share-btns">
+                                                <a href="http://www.youtube.com/user/chmcbd" title="YouTube" target="_blank"><span class="grey-youtube-icon"></span></a>
+                                                <a href="http://www.facebook.com/UNBiodiversity" title="Facebook" target="_blank"><span class="grey-facebook-icon"></span></a>
+                                                <a href="https://twitter.com/unbiodiversity" title="Twitter" target="_blank"><span class="grey-twitter-icon"></span></a>
+                                                <a href="https://www.linkedin.com/company/unbiodiversity" title="LinkedIn" target="_blank"><span class="grey-linkedin-icon"></span></a>
+                                                <a href="https://instagram.com/unbiodiversity" title="Instagram" target="_blank"><span class="grey-instagram-icon"></span></a>
+                                                <a href="/rss" title="RSS" target="_blank"><span class="grey-feed-icon"></span></a>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="block block-cbd-article block-byline-block">
+                                          <div class="content">
+                                            <div id="CBreadcrumbs" class="article-category text-uppercase"><span id="ctl21_CItems"><a href="/convention/default.shtml">Convention</a><span> // Text of the Convention</span></span>
+</div>
+                                            <div id="CLastUpdateDate" class="article-date">Friday // 5.13.2016</div>
+                                          </div>
+                                       </div>
+                                    </div>
+
+                                              <h1 class="cmsH1">Text of the Convention</h1>
+<div id="ctl15_CSkin">
+    
+
+    
+    
+    <div id="ctl15_CSkin2">
+        <div class="hlite"><a name="FullText"></a><h2>Full Text</h2>
+<p></p>
+<img src="/images/pdf_button.png"/> <a href="/doc/legal/cbd-ar.pdf">Arabic</a> | <a href="/doc/legal/cbd-zh.pdf">Chinese</a> | <a href="/doc/legal/cbd-en.pdf">English</a> | <a href="/doc/legal/cbd-fr.pdf">French</a> | <a href="/doc/legal/cbd-ru.pdf">Russian</a> | <a href="/doc/legal/cbd-es.pdf">Spanish</a>
+<p></p>
+<a href="https://treaties.un.org/doc/Treaties/1992/06/19920605%2008-44%20PM/Ch_XXVII_08p.pdf">View the official source on the UN Treaties website</a>
+<p></p>
+<a name="TextbyArticle"></a><h2>Text by Article</h2>
+<p></p>
+<a href="/convention/articles.shtml?a=cbd-00">Preamble</a><br /> <a href="/convention/articles.shtml?a=cbd-01">Article 1. Objectives</a><br /> <a href="/convention/articles.shtml?a=cbd-02">Article 2. Use of Terms</a><br /> <a href="/convention/articles.shtml?a=cbd-03">Article 3. Principle</a><br /> <a href="/convention/articles.shtml?a=cbd-04">Article 4. Jurisdictional Scope</a><br /> <a href="/convention/articles.shtml?a=cbd-05">Article 5. Cooperation</a><br /> <a href="/convention/articles.shtml?a=cbd-06">Article 6. General Measures for Conservation and Sustainable Use</a><br /> <a href="/convention/articles.shtml?a=cbd-07">Article 7. Identification and Monitoring</a><br /> <a href="/convention/articles.shtml?a=cbd-08">Article 8. In-situ Conservation</a><br /> <a href="/convention/articles.shtml?a=cbd-09">Article 9. Ex-situ Conservation</a><br /> <a href="/convention/articles.shtml?a=cbd-10">Article 10. Sustainable Use of Components of Biological Diversity</a><br /> <a href="/convention/articles.shtml?a=cbd-11">Article 11. Incentive Measures</a><br /> <a href="/convention/articles.shtml?a=cbd-12">Article 12. Research and Training</a><br /> <a href="/convention/articles.shtml?a=cbd-13">Article 13. Public Education and Awareness</a><br /> <a href="/convention/articles.shtml?a=cbd-14">Article 14. Impact Assessment and Minimizing Adverse Impacts</a><br /> <a href="/convention/articles.shtml?a=cbd-15">Article 15. Access to Genetic Resources</a><br /> <a href="/convention/articles.shtml?a=cbd-16">Article 16. Access to and Transfer of technology</a><br /> <a href="/convention/articles.shtml?a=cbd-17">Article 17. Exchange of Information</a><br /> <a href="/convention/articles.shtml?a=cbd-18">Article 18. Technical and Scientific Cooperation</a><br /> <a href="/convention/articles.shtml?a=cbd-19">Article 19. Handling of Biotechnology and Distribution of its Benefits</a><br /> <a href="/convention/articles.shtml?a=cbd-20">Article 20. Financial Resources</a><br /> <a href="/convention/articles.shtml?a=cbd-21">Article 21. Financial Mechanism</a><br /> <a href="/convention/articles.shtml?a=cbd-22">Article 22. Relationship with Other International Conventions</a><br /> <a href="/convention/articles.shtml?a=cbd-23">Article 23. Conference of the Parties</a><br /> <a href="/convention/articles.shtml?a=cbd-24">Article 24. Secretariat</a><br /> <a href="/convention/articles.shtml?a=cbd-25">Article 25. Subsidiary Body on Scientific, Technical and Technological Advice</a><br /> <a href="/convention/articles.shtml?a=cbd-26">Article 26. Reports</a><br /> <a href="/convention/articles.shtml?a=cbd-27">Article 27. Settlement of Disputes</a><br /> <a href="/convention/articles.shtml?a=cbd-28">Article 28. Adoption of Protocols</a><br /> <a href="/convention/articles.shtml?a=cbd-29">Article 29. Amendment of the Convention or Protocol</a><br /> <a href="/convention/articles.shtml?a=cbd-30">Article 30. Adoption and Amendment of Annexes</a><br /> <a href="/convention/articles.shtml?a=cbd-31">Article 31. Right to Vote</a><br /> <a href="/convention/articles.shtml?a=cbd-32">Article 32. Relationship between this Convention and Its Protocols</a><br /> <a href="/convention/articles.shtml?a=cbd-33">Article 33. Signature</a><br /> <a href="/convention/articles.shtml?a=cbd-34">Article 34. Ratification, Acceptance or Approval</a><br /> <a href="/convention/articles.shtml?a=cbd-35">Article 35. Accession</a><br /> <a href="/convention/articles.shtml?a=cbd-36">Article 36. Entry Into Force</a><br /> <a href="/convention/articles.shtml?a=cbd-37">Article 37. Reservations</a><br /> <a href="/convention/articles.shtml?a=cbd-38">Article 38. Withdrawals</a><br /> <a href="/convention/articles.shtml?a=cbd-39">Article 39. Financial Interim Arrangements</a><br /> <a href="/convention/articles.shtml?a=cbd-40">Article 40. Secretariat Interim Arrangements</a><br /> <a href="/convention/articles.shtml?a=cbd-41">Article 41. Depositary</a><br /> <a href="/convention/articles.shtml?a=cbd-42">Article 42. Authentic texts</a><br /> <a href="/convention/articles.shtml?a=cbd-a1">Annex I. Identification and Monitoring</a><br /> <a href="/convention/articles.shtml?a=cbd-a2-1">Annex II - Part 1. Arbitration</a><br /> <a href="/convention/articles.shtml?a=cbd-a2-2">Annex II - Part 2. Conciliation </a></div>
+    </div>
+</div>
+<p></p>
+
+
+
+
+
+
+
+
+
+
+
+                                           </article>
+                                           
+                                         </div>
+                                    </div>
+                                 </div>
+                              </section>
+                              <div class="layout layout--onecol">
+                                 <div class="layout__region layout__region--content">
+                                    <div class="block block-cbd-utility block-photo-swipe-block">
+                                       <!-- Root element of PhotoSwipe. Must have class pswp. -->
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </article>
+                     
+<!-- Dynamic Menu -->
+<table id="DynamicMenu"
+    style="display:none;position:absolute;border:1px solid #b0b0b0;background-color:#e0e0e0;z-index:99">
+<tr>
+<td valign="top">
+    <table id="DynamicMenu1" style="width:200px" class='menuDyn'>
+    <tr><td></td></tr>
+    </table>
+</td><td valign="top">
+    <table id="DynamicMenu2" style="width:200px" class='menuDyn'>
+    <tr><td></td></tr>
+    </table>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="javascript">$(document).ready(function(){});</script></form>
+                     
+
+<div id="__loading" class="cmsDialog" style="display: none; z-index: 200">
+    <table>
+        <tr>
+            <td>
+                <img id="__loadingIcon" src="/cms/resources/icons/loading-32.gif" style="display: none"></td>
+        </tr>
+    </table>
+</div>
+
+<form id="__axstateform" action="" style="display: none;">
+    <input type="text" id="__axstate" value="[]" style="display: none;" />
+</form>
+
+                     
+                  <a href="#" class="go-to-top-btn"><span class="hidden">To Top</span></a>
+               </div>
+               <footer class="footer">
+                  <div id="block-followblock" class="follow-us settings-tray-editable block block-cbd-utility block-follow-block" data-drupal-settingstray="editable">
+                     <div class="container">
+                        <div class="row">
+                           <div class="col-12 col-lg-3 d-flex align-items-center">
+                              <div class="h2 text-white text-uppercase m-0">Follow us</div>
+                           </div>
+                           <div class="col-12 col-lg-9">
+                              <div class="nav flex-follow-us">
+                                 <a href="http://www.youtube.com/user/chmcbd" title="YouTube">
+                                 <img src="/themes/custom/bootstrap_sass/images/someround_youtube_neg.svg" alt="YouTube" loading="lazy">
+                                 </a>
+                                 <a href="http://www.facebook.com/UNBiodiversity" title="Facebook">
+                                 <img src="/themes/custom/bootstrap_sass/images/someround_facebook_neg.svg" alt="Facebook" loading="lazy">
+                                 </a>
+                                 <a href="https://twitter.com/unbiodiversity" title="Twitter">
+                                 <img src="/themes/custom/bootstrap_sass/images/someround_twitter_neg.svg" alt="Twitter" loading="lazy">
+                                 </a>
+                                 <a href="https://www.linkedin.com/company/unbiodiversity" title="LinkedIn">
+                                 <img src="/themes/custom/bootstrap_sass/images/someround_linkedin_neg.svg" alt="LinkedIn" loading="lazy">
+                                 </a>
+                                 <a href="https://instagram.com/unbiodiversity" title="Instagram">
+                                 <img src="/themes/custom/bootstrap_sass/images/someround_instagram_neg.svg" alt="Instagram" loading="lazy">
+                                 </a>
+                                 <a href="/rss" title="RSS">
+                                 <img src="/themes/custom/bootstrap_sass/images/someround_feed_neg.svg" alt="RSS" loading="lazy">
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="cbd-footer">
+                     <div class="container">
+                        <div class="row">
+                           <div id="block-quicklinksblock" class="footer-block footer-margin col-12 col-lg-5 settings-tray-editable block block-cbd-utility block-quick-links-block" data-drupal-settingstray="editable">
+                              <h5 class="h4 text-uppercase">quick links</h5>
+                              <hr>
+                              <div class="footer-links two-column">
+                                 <a href="https://absch.cbd.int/" title="Access and Benefit-Sharing Clearing-House">Access and Benefit-Sharing Clearing-House</a>
+                                 <a href="https://bch.cbd.int/" title="Biosafety Clearing-House">Biosafety Clearing-House</a>
+                                 <a href="https://chm.cbd.int/" title="Clearing-House Mechanism">Clearing-House Mechanism</a>
+                                 <a href="/contributions" title="Contributions">Contributions</a>
+                                 <a href="https://www.cbd.int/countries/" title="Country Profiles">Country Profiles</a>
+                                 <a href="/meetings/" title="Meetings and Events">Meetings and Events</a>
+                                 <a href="/nbsap" title="National Biodiversity Strategies and Action Plans (NBSAPs)">National Biodiversity Strategies and Action Plans (NBSAPs)</a>
+                                 <a href="/nfp" title="National Focal Points">National Focal Points</a>
+                                 <a href="/reports" title="National Reports">National Reports</a>
+                                 <a href="/news/" title="News Headlines">News Headlines</a>
+                                 <a href="/notifications/" title="Notifications">Notifications</a>
+                                 <a href="/parties" title="Parties">Parties</a>
+                                 <a href="/publications" title="Publications">Publications</a>
+                              </div>
+                           </div>
+                           <div id="block-topicsfooterblock" class="footer-block footer-margin col-12 col-lg-3 settings-tray-editable block block-cbd-utility block-topics-footer-block" data-drupal-settingstray="editable">
+                              <h5 class="h4 text-uppercase">Topics</h5>
+                              <hr>
+                              <div class="footer-links">
+                                 <a href="/topic/business-women-youth-and-other-stakeholders" title="Business, Women, Youth and other Stakeholders">Business, Women, Youth and other Stakeholders</a>
+                                 <a href="/topic/climate-change" title="Climate Change">Climate Change</a>
+                                 <a href="/topic/poverty-reduction" title="Poverty Reduction">Poverty Reduction</a>
+                                 <a href="/topic/food" title="Food">Food</a>
+                                 <a href="/topic/water" title="Water">Water</a>
+                                 <a href="/topic/indigenous-peoples-and-local-communities" title="Indigenous Peoples and Local Communities">Indigenous Peoples and Local Communities</a>
+                              </div>
+                           </div>
+                           <div class="desktop-only footer-block footer-margin col-6 col-lg-2">
+                              <h5 class="h4 text-uppercase">Information</h5>
+                              <hr>
+                              <div class="flex-one-column">
+                                 <a href="/contact" title="Contact us">Contact us</a>
+                                 <a href="/terms" title="Terms of Use">Terms of Use</a>
+                                 <a href="/privacy" title="Privacy Policy">Privacy Policy</a>
+                                 <a href="/credits" title="Credits">Credits</a>
+                                 <a href="/copyright" title="© CBD Secretariat">© CBD Secretariat</a>
+                              </div>
+                           </div>
+                           <div class="desktop-only footer-block footer-margin col-6 col-lg-2">
+                              <h5 class="h4 text-uppercase">A part of</h5>
+                              <hr>
+                              <img class="uno-brand" src="/themes/custom/bootstrap_sass/images/UN_brand_neg.svg" alt="UN logo" loading="lazy">
+                              <img class="uno-environment" src="/themes/custom/bootstrap_sass/images/UNEP_2019_brand_white.svg" alt="UN Environment Programme logo" loading="lazy">
+                           </div>
+                           <div class="mobile-only footer-block footer-margin col-12">
+                              <div class="row">
+                                 <div class="col-6">
+                                    <div class="footer-headline">INFORMATION</div>
+                                 </div>
+                                 <div class="col-6">
+                                    <div class="footer-headline">A PART OF</div>
+                                 </div>
+                              </div>
+                              <div class="row">
+                                 <div class=" col-12">
+                                    <hr>
+                                 </div>
+                              </div>
+                              <div class="row">
+                                 <div class="footer-block col-6 ">
+                                    <div class="flex-one-column">
+                                       <a href="/contact" title="Contact us">Contact us</a>
+                                       <a href="/terms" title="Terms of Use">Terms of Use</a>
+                                       <a href="/privacy" title="Privacy Policy">Privacy Policy</a>
+                                       <a href="/credits" title="Credits">Credits</a>
+                                       <a href="/copyright" title="© CBD Secretariat">© CBD Secretariat</a>
+                                    </div>
+                                 </div>
+                                 <div class="footer-block col-6 ">
+                                    <img class="uno-brand" src="/themes/custom/bootstrap_sass/images/UN_brand_neg.svg" alt="UN logo" loading="lazy">
+                                    <img class="uno-environment" src="/themes/custom/bootstrap_sass/images/UNEP_2019_brand_white.svg" alt="UN Environment Programme logo" loading="lazy">
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </footer>
+            </div>
+         </div>
+      </div>
+ 
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","scriptPath":null,"pathPrefix":"","currentPath":"node\/769","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"google_analytics":{"trackOutbound":true,"trackMailto":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip"},"lazy":{"lazysizes":{"lazyClass":"lazyload","loadedClass":"lazyloaded","loadingClass":"lazyloading","preloadClass":"lazypreload","errorClass":"lazyerror","autosizesClass":"lazyautosizes","srcAttr":"data-src","srcsetAttr":"data-srcset","sizesAttr":"data-sizes","minSize":40,"customMedia":[],"init":true,"expFactor":1.5,"hFac":0.8,"loadMode":2,"loadHidden":true,"ricTimeout":0,"throttleDelay":125,"plugins":[]},"placeholderSrc":"","preferNative":false,"minified":true,"libraryPath":"\/libraries\/lazysizes"},"ajaxTrustedUrl":{"\/search":true},"user":{"uid":0,"permissionsHash":"18916e772d3fa700ca68b4fd28a2786232dfeedd79b6b05e5d78a3a9a2b309c3"}}</script>
+    <script src="/Styles/UI/Templates/phoenix/resources/js-drupal-1.js"></script>
+    <script src="/Styles/UI/Templates/phoenix/resources/js-drupal-2.js"></script>
+    <script src="/Styles/UI/Templates/phoenix/resources/js-drupal-3.js"></script>
+    
+    
+
+  </body>
+</html>

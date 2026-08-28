@@ -21,12 +21,14 @@ def load_chunks() -> list[dict]:
     return chunks
 
 
-def search_chunks(query: str, limit: int = 5) -> list[dict]:
+def search_chunks(query: str, limit: int = 5, jurisdiction: str | None = None) -> list[dict]:
     query_tokens = _tokens(query)
     if not query_tokens:
         return []
     results = []
     for chunk in load_chunks():
+        if jurisdiction and chunk.get("jurisdiction", "india") != jurisdiction:
+            continue
         text_tokens = _tokens(chunk.get("text", ""))
         overlap = query_tokens & text_tokens
         if overlap:
@@ -36,4 +38,3 @@ def search_chunks(query: str, limit: int = 5) -> list[dict]:
             results.append(result)
     results.sort(key=lambda item: item["score"], reverse=True)
     return results[:limit]
-

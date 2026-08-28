@@ -1,0 +1,5 @@
+product_category,ipr_type,priority,preliminary_check,required_user_facts,source_ids,expected_output
+any,patent,high,Assess international novelty inventive step disclosure and treaty filing route,Target countries technical feature publication history genetic-resource/TK origin,PCT-TREATY;TRIPS-AGREEMENT;WIPO-GRATK-TREATY;CBD-TREATY,Separate treaty-level screening; national filing rules remain country-specific
+any,trademark,high,Assess Madrid eligibility and national designation requirements,Mark owner target countries goods/services class,MADRID-PROTOCOL;TRIPS-AGREEMENT,International filing route plus country-by-country clearance warning
+any,design,medium,Assess Hague eligibility and national design requirements,Visual design novelty target countries disclosure history,HAGUE-AGREEMENT;TRIPS-AGREEMENT,International design filing route plus national-law warning
+any,gi,medium,Assess origin reputation and protection in each target jurisdiction,Place of origin producer group specification target countries,TRIPS-AGREEMENT;PARIS-CONVENTION,International GI screening; protection depends on each destination country
